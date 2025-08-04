@@ -3,6 +3,7 @@ package com.example.Spring_boot_Elearning.controller;
 import com.example.Spring_boot_Elearning.entities.Video;
 import com.example.Spring_boot_Elearning.playload.CustomMessage;
 import com.example.Spring_boot_Elearning.services.VideoService;
+import org.springframework.core.io.Resource;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;
@@ -12,6 +13,7 @@ import java.util.UUID;
 
 @RestController
 @RequestMapping("/api/v1/videos")
+@CrossOrigin("*")
 public class VideoController {
 
     private final VideoService videoService;
